@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Links oficiais dos simuladores de mesa automotiva para teste fechado na Google Play."
+    />
+    <title>Simuladores de Mesa Automotiva</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #050505;
+        --panel: #101216;
+        --panel-2: #171a20;
+        --text: #ffffff;
+        --muted: #b8bdc7;
+        --line: rgba(255, 255, 255, 0.14);
+        --accent: #34d058;
+        --accent-2: #2f7df6;
+        --warm: #ffcc4d;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at top, rgba(47, 125, 246, 0.18), transparent 30rem),
+          var(--bg);
+        color: var(--text);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        letter-spacing: 0;
+      }
+
+      .page {
+        width: min(100%, 620px);
+        margin: 0 auto;
+        padding: 28px 18px 34px;
+      }
+
+      header {
+        padding: 10px 0 24px;
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: clamp(2rem, 9vw, 3.8rem);
+        line-height: 0.95;
+        letter-spacing: 0;
+        text-transform: uppercase;
+      }
+
+      .subtitle {
+        margin: 0 auto;
+        width: min(100%, 430px);
+        color: var(--muted);
+        font-size: 1rem;
+        line-height: 1.5;
+      }
+
+      .cards {
+        display: grid;
+        gap: 16px;
+      }
+
+      .card {
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        background: linear-gradient(180deg, var(--panel-2), var(--panel));
+        box-shadow: 0 22px 55px rgba(0, 0, 0, 0.32);
+        text-align: center;
+      }
+
+      .app-icon {
+        width: 104px;
+        height: 104px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 24px;
+        object-fit: cover;
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.42);
+      }
+
+      .card h2 {
+        margin: 14px 0 8px;
+        font-size: 1.35rem;
+        line-height: 1.15;
+      }
+
+      .card p {
+        margin: 0 0 16px;
+        color: var(--muted);
+        line-height: 1.45;
+      }
+
+      .button {
+        display: flex;
+        min-height: 56px;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        border: 0;
+        border-radius: 14px;
+        background: var(--accent);
+        color: #071109;
+        cursor: pointer;
+        font: inherit;
+        font-weight: 950;
+        text-align: center;
+        text-transform: uppercase;
+        box-shadow: 0 16px 30px rgba(52, 208, 88, 0.22);
+      }
+
+      .button.blue {
+        background: var(--accent-2);
+        color: #fff;
+        box-shadow: 0 16px 30px rgba(47, 125, 246, 0.24);
+      }
+
+      .link-box {
+        overflow-wrap: anywhere;
+        margin-top: 12px;
+        padding: 10px;
+        border: 1px dashed var(--line);
+        border-radius: 12px;
+        color: #d7dce6;
+        font-size: 0.88rem;
+        line-height: 1.35;
+      }
+
+      .notice {
+        min-height: 24px;
+        margin: 16px 0 0;
+        color: var(--warm);
+        font-weight: 800;
+        text-align: center;
+      }
+
+      footer {
+        padding: 26px 0 0;
+        color: #8d93a0;
+        font-size: 0.88rem;
+        line-height: 1.5;
+        text-align: center;
+      }
+
+      @media (min-width: 760px) {
+        .page {
+          width: min(100%, 980px);
+          padding-top: 38px;
+        }
+
+        .cards {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1>Simuladores de Mesa Automotiva</h1>
+        <p class="subtitle">
+          Copie o link do simulador que voce quer enviar e mande para seus amigos.
+        </p>
+      </header>
+
+      <section class="cards" aria-label="Links dos simuladores">
+        <article class="card">
+          <img class="app-icon" src="icone-app-novo.png" alt="Icone do app novo" />
+          <h2>Simulador 22</h2>
+          <p>Link do novo teste fechado.</p>
+          <button
+            class="button"
+            type="button"
+            data-copy="https://mesa-automotiva.github.io/simulador-mesa-2-teste-fechado/"
+          >
+            Clique para copiar o link
+          </button>
+          <div class="link-box">
+            https://mesa-automotiva.github.io/simulador-mesa-2-teste-fechado/
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="app-icon" src="icone-app-antigo.png" alt="Icone do app antigo" />
+          <h2>Mesa Automotiva</h2>
+          <p>Link do teste fechado antigo.</p>
+          <button
+            class="button blue"
+            type="button"
+            data-copy="https://mesa-automotiva.github.io/simulador-mesa-teste-fechado/"
+          >
+            Clique para copiar o link
+          </button>
+          <div class="link-box">
+            https://mesa-automotiva.github.io/simulador-mesa-teste-fechado/
+          </div>
+        </article>
+      </section>
+
+      <p class="notice" id="notice" role="status" aria-live="polite"></p>
+
+      <footer>
+        Links oficiais dos simuladores de mesa automotiva.<br />
+        © 2026 Mesa Automotiva Simulator.
+      </footer>
+    </main>
+
+    <script>
+      const notice = document.getElementById("notice");
+
+      async function copyLink(link) {
+        try {
+          await navigator.clipboard.writeText(link);
+        } catch (error) {
+          const input = document.createElement("textarea");
+          input.value = link;
+          input.setAttribute("readonly", "");
+          input.style.position = "fixed";
+          input.style.opacity = "0";
+          document.body.appendChild(input);
+          input.select();
+          document.execCommand("copy");
+          document.body.removeChild(input);
+        }
+
+        notice.textContent = "Link copiado. Agora e so colar e enviar.";
+        window.clearTimeout(copyLink.timer);
+        copyLink.timer = window.setTimeout(() => {
+          notice.textContent = "";
+        }, 3200);
+      }
+
+      document.querySelectorAll("[data-copy]").forEach((button) => {
+        button.addEventListener("click", () => copyLink(button.dataset.copy));
+      });
+    </script>
+  </body>
+</html>
